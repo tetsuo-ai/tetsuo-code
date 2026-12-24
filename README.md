@@ -34,8 +34,10 @@ Set your API key in Settings (gear icon) after launching.
 
 ### pip Install
 
+The package is not on PyPI. Install it from this repository:
+
 ```bash
-pip install tetsuocode
+pip install git+https://github.com/tetsuo-ai/tetsuo-code
 ```
 
 ```bash
